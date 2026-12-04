@@ -1,8 +1,8 @@
 {
-  "version": "0.7.36",
-  "built": "2026-12-04T16:27:18Z",
+  "version": "0.7.37",
+  "built": "2026-12-04T23:30:59Z",
   "apk": "ranch.apk",
   "linux": "ranch-linux-x86_64.tar.gz",
-  "sha256_apk": "ba671e1d7820715865b7a10fbcb29e20d61da78a4736bbc862a4b7d04638251b",
+  "sha256_apk": "dc91114409e8082c028b89ba9c896ceda11893ec5720e7781bd4d23967cb19cb",
   "sha256_linux": "b96696524b371b2d8b58915157d1ecba7a621e203674511b2ced619c17968872"
 }
